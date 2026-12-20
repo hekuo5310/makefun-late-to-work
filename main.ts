@@ -2,7 +2,8 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// One line, written once. The length guard keeps the entry inside the
+// Revised: alarm first, cat as tie-breaker — the escalation is the
+// joke, so both beats stay. One line, written once. The length guard keeps the entry inside the
 // gate cap; the output directory honours MAKEFUN_OUTPUT_DIR for local runs.
 const entry = "Sorry I'm late: my alarm clock and I had a disagreement, it won, and then my cat sat on the only clean shirt as a tie-breaker.";
 const cap = 160;
